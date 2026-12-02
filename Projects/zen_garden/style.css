@@ -13,22 +13,53 @@
 .menu-item:focus-within .submenu {
     display: block;
 }
+
 body {
+
   /* 1. Path to your image file */
-  background-image: url("images/background.png");
+  background-image: url("images/backgroung-serene.jpg");
 
   /* 2. Prevent the image from repeating/tiling */
   background-repeat: no-repeat;
 
   /* 3. Scale the image to fill the entire container */
-  background-size: cover;
+  background-size: contain;
 
   /* 4. Center the image horizontally and vertically */
-  background-position: center
+  background-position: center;
 
   /* 5. Optional: Keep the image fixed in place while scrolling */
   background-attachment: fixed;
 
   /* 6. Fallback color if the image fails to load */
   background-color: red;
+
+}
+#utility-nav{
+	text-decoration: none;
+	background-color:grey;
+	padding: 10px 20px;
+	border: 2px black solid;
+	border-radius: 5px;
+	color:black;
+    }
+ #main-nav{
+          text-decoration: none;
+          background-color:grey;
+          padding: 10px 20px;
+          border: 2px black solid;
+          border-radius: 5px;
+          color:black;
+   }   
+ ul{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding:1px; 
+    margin:1px;
+    justify-content:space-evenly;
+    color:grey;
+}
+a:hover{
+    color:green
 }

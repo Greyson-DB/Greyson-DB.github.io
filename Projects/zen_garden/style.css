@@ -24,6 +24,8 @@ body {
 
   /* 3. Scale the image to fill the entire container */
   background-size: 100vh;
+  
+  background-size:100%;
 
   /* 4. Center the image horizontally and vertically */
   background-position: center;
@@ -32,7 +34,7 @@ body {
   background-attachment: fixed;
 
   /* 6. Fallback color if the image fails to load */
-  background-color: white;
+  background-color: black;
 
 }
 #utility-nav{
@@ -64,5 +66,21 @@ a:hover{
     color:green
 }
 a{
-    color:yellow
+    color:darkred;
+}
+#branding{
+    border-color:black;
+    border:1px;
+    margin-top:20vh;
+    margin-bottom:20vh;
+    background-color:white;
+    padding-top:5vh;                     
+    padding-bottom:5vh;   
+    padding-right:50vh;
+
+}
+p{
+    color:pink;
+    background-color:rgba(28, 212, 98, 0.65); 
+    
 }

@@ -23,7 +23,7 @@ body {
   background-repeat: no-repeat;
 
   /* 3. Scale the image to fill the entire container */
-  background-size: contain;
+  background-size: 100vh;
 
   /* 4. Center the image horizontally and vertically */
   background-position: center;
@@ -32,12 +32,12 @@ body {
   background-attachment: fixed;
 
   /* 6. Fallback color if the image fails to load */
-  background-color: red;
+  background-color: white;
 
 }
 #utility-nav{
 	text-decoration: none;
-	background-color:grey;
+	background-color:white;
 	padding: 10px 20px;
 	border: 2px black solid;
 	border-radius: 5px;
@@ -62,4 +62,7 @@ body {
 }
 a:hover{
     color:green
+}
+a{
+    color:yellow
 }

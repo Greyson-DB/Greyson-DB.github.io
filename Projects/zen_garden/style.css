@@ -39,17 +39,17 @@ body {
 }
 #utility-nav{
 	text-decoration: none;
-	background-color:white;
+	background-color:ivory;
 	padding: 10px 20px;
-	border: 2px black solid;
+	border: 2px ;
 	border-radius: 5px;
 	color:black;
     }
  #main-nav{
           text-decoration: none;
-          background-color:grey;
+          background-color:ivory;
           padding: 10px 20px;
-          border: 2px black solid;
+          border: ;
           border-radius: 5px;
           color:black;
    }   
@@ -66,7 +66,8 @@ a:hover{
     color:green
 }
 a{
-    color:darkred;
+    color: darkred;
+
 }
 #branding{
     border-color:black;
@@ -76,11 +77,79 @@ a{
     background-color:white;
     padding-top:5vh;                     
     padding-bottom:5vh;   
-    padding-right:50vh;
+    padding-right:50vh;url(https://careercenter.apsva.us/home-2-2/attendance-information/)
 
 }
 p{
-    color:pink;
-    background-color:rgba(28, 212, 98, 0.65); 
-    
+    color:rgb(0, 0, 0);
+    background-color:rgba(13, 220, 68, 0.5);
+}
+#quiklinks-container{
+    border-color:black;
+    border:1px;
+    margin-top:20vh;
+    margin-bottom:20vh;
+    background-color:limegreen;
+    padding-top:5vh;                     
+    padding-bottom:5vh;   
+    padding-right:50vh;
+}
+.card-list{
+  display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap: 1rem;
+    width:90vw;
+    margin-left: auto;
+    margin-right: auto;
+    padding:0;
+    text-align: center;
+}
+.sizetwo{
+	width:300px;
+	height:150px;}
+
+.card img{
+width:70%;
+aspect-ratio:4/3;
+object-fit:cover;
+}
+.sizetwo{
+	width:300px;
+	height:150px;}
+
+
+#branding img{
+	width:75vw;
+	padding:0;
+}
+.hero-image{
+    width:98.5vw;
+    padding:0;
+    margin:0;
+}
+.hero-text{
+    text-align:center;
+
+}
+.c{
+	
+        display:grid;
+        grid-template-columns:repeat(6, 1fr);
+        gap: 2rem;
+        width:70vw;
+        margin:0 auto;
+        padding:0;
+        text-align:center;
+        list-style: none;
+	background-color: #f2f2f2;
+}
+.h2{
+    text-align:center;
+    color:black;
+}
+.social {
+  width: 30vw;
+  height: 30vh;
+  display: flex;
+  margin: 0 auto;
 }
